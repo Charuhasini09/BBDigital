@@ -1,0 +1,35 @@
+.sub-main {
+    color: white;
+    padding: 50px;
+    display: block;
+    text-align: center;
+    margin: 100px;
+    background-color:#1B365D ;
+}
+
+.sub-head {
+    font-size: 40px;
+}
+
+.sub-para {
+    font-size: 30px;
+    font-weight: 400;
+}
+
+.get-started {
+    font-weight: 500;
+    font-size: 20px;
+    color: #eeffff;
+    background: #1B365D;
+    border: 2px solid white;
+    border-radius: 10px;
+    transition: all 300ms ease-in;
+    padding: 30px;
+
+}
+
+.get-started:hover {
+    cursor: pointer;
+    color: black;
+    background-color: white;
+}

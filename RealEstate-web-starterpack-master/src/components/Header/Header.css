@@ -1,0 +1,26 @@
+.h-wrapper{
+    background: white;
+    z-index: 99;
+    position: sticky;
+    top: 0;
+    font-family: "Univers Condensed",sans-serif;
+    font-size: 18px;
+}
+
+.h-container{
+    justify-content:space-between;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    background-color: white;
+}
+
+.h-menu{
+    gap: 2rem;
+}
+
+.h-menu>*:hover{
+    cursor: pointer;
+    color:#005D99;
+    border-bottom: 4px #005d99 solid;
+    padding-bottom: 10px;
+}

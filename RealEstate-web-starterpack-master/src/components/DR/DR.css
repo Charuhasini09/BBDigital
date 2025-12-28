@@ -1,0 +1,20 @@
+.c-wrapper{
+    background-color: #D7DF23;
+    padding:25px 100px;
+}
+
+.c-container{
+    justify-content: space-around;
+    gap: 1rem;
+    font-size: 30px;
+    color: #005D99;
+    background-color: white;
+    padding: 25px;
+    border-radius: 16px;
+    font-family: "Univers LT W01_67 Bold_1476016", serif !important;
+}
+
+.dr-img{
+    margin-bottom: 20px ;
+}
+

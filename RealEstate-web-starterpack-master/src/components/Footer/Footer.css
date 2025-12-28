@@ -1,0 +1,71 @@
+.section-container {
+    margin: 0 auto;
+    max-width: 1140px;
+    padding: 0 15px 100px;
+}
+
+.columns-wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 55px;
+}
+
+.company-info {
+    overflow: visible;
+}
+
+.column {
+    overflow: hidden;
+}
+
+.p1 {
+    font-size: 25px;
+    padding-bottom: 15px;
+    color: grey;
+    margin: 0px 0px 15px;
+}
+
+.links {
+    font-size: 20px;
+    color: #005d99;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 70px;
+
+}
+
+.sub-title {
+    margin-bottom: 10px;
+    color: #005d99;
+    font-size: 40px;
+    font-weight: 600;
+    margin-top: 70px;
+}
+
+.social-links {
+    margin-bottom: 10px;
+    justify-content: space-between;
+    display: flex;
+    flex-direction: row;
+}
+
+.button-foot {
+    margin-top: 20px;
+    display: inline-block;
+    padding: 10px 50px;
+    font-family:  "Univers Condensed",sans-serif;
+    font-size: 20px;
+    color: #005D99;
+    border: 1px solid #005D99;
+    border-radius: 30px;
+    background-color: rgba(0, 0, 0, 0);
+    text-decoration: none;
+    transition: color .2s ease-in-out, background-color .2s ease-in-out, opacity .2s ease-in-out;
+    text-align: center;
+}
+
+.button-foot:hover {
+    background-color: #005D99;
+    color: #fff;
+}
